@@ -1,5 +1,30 @@
 ﻿# What's New in FusionReactor
 
+## FusionReactor 2026.2.0 released
+
+**Published: December 3, 2026**
+
+ - New tracking for CF tags in ColdFusion and Lucee along with fixes and improvements:
+    - `cfexecute`
+    - `cfdocument`
+    - `cfhtmltopdf` (ColdFusion) / `cfpdf` (Lucee)
+    - `cftransaction`
+    - `cffile`
+    - `cfzip`
+    - `cfimage`
+    - `cfspreadsheet` (ColdFusion)
+    - `cfsearch`, `cfindex`, `cfcollection` (ColdFusion)
+    - SOAP calls
+ - New insights for Java virtual threads
+    - Exported metrics and graphs detailing the number of virtual threads
+    - Transaction profiling
+    - Ability to dump and view
+    - Capability to inspect in the debugger with `-Dfr.jvmti.enable.virtual.threads=true` (experimental - not suitable outside of developer environments)
+ - More reliable session tracking
+ - Increased support for latest application servers
+ - FRAM support for Windows without wmWMICic
+ - [Various bug fixes and improvements](./release-notes.md)
+
 ## FusionReactor 2026.1.3 released
 
 **Published: June 29, 2026**

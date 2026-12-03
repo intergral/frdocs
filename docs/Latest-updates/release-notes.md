@@ -1,6 +1,25 @@
 ﻿
 # FusionReactor Agent Releases
 
+## 2026.2.0 - 3rd Dec. 2026
+
+| Issue Type              | Summary                                                                                          |
+|-------------------------|--------------------------------------------------------------------------------------------------|
+| New-Feature/Improvement | Improve and add instrumentation for CF tags in ColdFusion.                                       |
+| New-Feature/Improvement | Improve and add instrumentation for CF tags in Lucee.                                            |
+| New-Feature/Improvement | Add more support for Java virtual threads.                                                       |
+| Improvement             | Increase reliability of session tracking.                                                        |
+| Improvement             | Flag when a transaction has child transactions with errors for easier discoverability in the UI. |
+| Improvement             | Add notice to FRAM service logs when files owned by root may prevent proper function.            |
+| Improvement             | Add detection for newer versions of Lucee and Tomcat.                                            |
+| Improvement             | Add ability to use FRAM on Windows lacking WMIC                                                  |
+| Bug                     | Prevent race condition from disrupting metrics export.                                           |
+| Bug                     | Remove possibility of unbounded thread increase due to Cloud UI tunnel connection issues.        |
+| Bug                     | Stop config save errors from disabling reports.                                                  |
+| Bug                     | Ensure detection of classes recompiled by Lucee is correct everywhere.                           |
+| Bug                     | Escape log labels to prevent ingest errors.                                                      |
+| Bug                     | Prevent NPE in log processing due to faulty config.                                              |
+
 ## 2026.1.3 - 29th Jun. 2026
 
 | Issue Type  | Summary                                                             |
