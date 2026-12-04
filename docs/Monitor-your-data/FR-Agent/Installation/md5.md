@@ -1,6 +1,25 @@
 # FusionReactor MD5s
 ## Values for FusionReactor install files
 
+## FusionReactor 2026.2.0
+Release Date: 3rd Dec 2026
+
+| File                                        | MD5                              |
+|---------------------------------------------|----------------------------------|
+| debuglibs-2026.2.0.zip                      | bec83c75c9438b65790891d371ed6ddd |
+| frjvmti_x64.dll                             | 8321b3b29cbb5a70e1b1a5353b35b516 |
+| fusionreactor-core-api-2026.2.0-javadoc.jar | 1419ad0498304d89776e45e02866c120 |
+| fusionreactor.jar                           | cf93003cf2ae6d94d45cefbeaf64e509 |
+| FusionReactor_linux-x64_2026_2_0.sh         | 9a48b08aaaa12b1fc588d3f33e81a7c4 |
+| FusionReactor_macos_2026_2_0.dmg            | 22817eb9e57dbd8a574e9c8dce54aa9a |
+| FusionReactor_unix_nojre_2026_2_0.tar.gz    | 7781e82365a735f9decc004a05b96d3d |
+| FusionReactor_windows_nojre_2026_2_0.zip    | 6093522ebf97ad70825e09de6b2538d9 |
+| FusionReactor_windows-x64_2026_2_0.exe      | e7e6ae94d58a1ae4b54c1b26acf9b0a2 |
+| libfrjvmti_aarch64.so                       | 2d37d6f5185bb0dd75587d6cec96b393 |
+| libfrjvmti_arm64.dylib                      | 0d1717c54daf6427fa75f2a491c10837 |
+| libfrjvmti_x64.dylib                        | 38429ce2f4ebb1a3257ec60fd09a9ccd |
+| libfrjvmti_x64.so                           | c7514b8011570fdfe451cf7f75f7ced3 |
+
 
 ## FusionReactor 2026.1.3
 Release Date: 29th Jun 2026
