@@ -1,5 +1,11 @@
 ﻿# What's New in FusionReactor
 
+## FusionReactor 2026.2.1 released
+
+**Published: December 10, 2026**
+
+Security update that addresses various CVEs as well as updating FRAM to Java 8u514.
+
 ## FusionReactor 2026.2.0 released
 
 **Published: December 3, 2026**
@@ -22,7 +28,7 @@
     - Capability to inspect in the debugger with `-Dfr.jvmti.enable.virtual.threads=true` (experimental - not suitable outside of developer environments)
  - More reliable session tracking
  - Increased support for latest application servers
- - FRAM support for Windows without wmWMICic
+ - FRAM support for Windows without WMIC
  - [Various bug fixes and improvements](./release-notes.md)
 
 ## FusionReactor 2026.1.3 released
