@@ -10,6 +10,7 @@ theme:
   favicon: images/FRAtom_Blue.svg
   logo: images/FRAtom_White.svg
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.footer
     # - toc.integrate
@@ -20,9 +21,9 @@ theme:
     - content.code.copy
     - content.action.edit  # This enables the edit button on each page
   language: en
-  font:  
-    text: 'Inter'
-    code: 'monospace'
+  font:
+    text: Poppins
+    code: JetBrains Mono
   palette:
     # Light mode
     - scheme: default
@@ -43,16 +44,16 @@ theme:
 
 nav:
   - Home: index.md
-  - GETTING STARTED:
+  - Get started:
      - Create your account: Getting-started/Trial.md
      - Install FusionReactor: Getting-started/install-fr.md
      - Introduction to FusionReactor: Getting-started/intro-to-fr.md
-  - LATEST UPDATES:
+  - Updates:
      - What's new: Latest-updates/WhatsNew.md
      - Releases:
         - FR Agent: Latest-updates/release-notes.md
         - Downloads: Latest-updates/Downloads.md
-  - TUTORIALS & WALKTHROUGHS:
+  - Tutorials:
      - Overview: Getting-started/Tutorials/Overview.md
      - Performance analysis:
         - Post-crash troubleshooting: Getting-started/Tutorials/crash-troubleshoot-onprem.md
@@ -82,7 +83,7 @@ nav:
      - OpenTelemetry:
         - OTel shipping with FusionReactor: Getting-started/Tutorials/otel-shipping.md
         - Migrating from a dual OTel + FR agent setup: Getting-started/Tutorials/otel-migration.md
-  - INSTALLATION GUIDES:
+  - Install:
      - Best Practices:
         - Overview: Best-Practices/Installation/installation-overview.md
         - Local server:
@@ -143,7 +144,7 @@ nav:
      - Log monitoring: Monitor-your-data/Log-monitoring/overview.md
      - Deep: Monitor-your-data/Deep/overview.md
      - MCP Interfaces: Monitor-your-data/MCP/mcp-overview.md
-  - FEATURES:
+  - Features:
      - CPU Sampler:
         - Data-insights/Features/CPU-Sampler/CPU-Sampler.md
         - Settings: Data-insights/Features/CPU-Sampler/CPU-Sampler-Settings.md
@@ -383,7 +384,7 @@ nav:
         - OpsPilot Assistant:
            - Overview: Data-insights/Features/OpsPilot/AIoverview.md
            - User guide: Data-insights/Features/OpsPilot/OpsPilot-user-guide.md
-  - ADMIN & DATA:
+  - Admin & data:
      - Billing:
         - Overview: Admin-and-data/Billing/On-Premise/billing.md
         - Licenses: Admin-and-data/Billing/On-Premise/licenses.md
@@ -574,6 +575,7 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/fr-style.css
 
 extra:
   analytics: 
@@ -594,6 +596,7 @@ extra:
 
 extra_javascript:
   - javascripts/feedback.js
+  - javascripts/fr-home.js
   - 'https://code.jquery.com/jquery-3.4.1.min.js'
   - 'script/custom.js'
   - 'script/intercom.js'
