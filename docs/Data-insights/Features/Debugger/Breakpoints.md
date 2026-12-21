@@ -196,7 +196,7 @@ There are 4 supported handlers :
 
 ### Enable Interactive Debugger - Pause thread
 
-The interactive debugger allows you to pause and manually step through a thread’s execution, enabling you to observe variable values as the thread progresses. Any paused threads are displayed in the **Paused Threads** section of the [Debugger](https://Data-insights/Features/Debugger/Overview/) page.
+The interactive debugger allows you to pause and manually step through a thread’s execution, enabling you to observe variable values as the thread progresses. Any paused threads are displayed in the **Paused Threads** section of the [Debugger](/Data-insights/Features/Debugger/Overview/) page.
 
 The interactive debugger supports pausing a thread indefinitely or for a specific duration before automatically resuming. If you view the paused thread before the timeout expires, **the thread will remain paused indefinitely**, regardless of the initial timeout setting.
 
