@@ -1,6 +1,6 @@
 # How to detect deadlocks in on-prem
 
-The [FusionReactor deadlock plugin](https://docs.fusion-reactor.com/Plugins/FusionReactor-Deadlock-Plugin/) polls all Java threads running in the JVM that your server is running on every 30 seconds. Any Java thread deadlocks detected are written to a log file (deadlock.log, see below) and a notification (see below) is created for that particular deadlock. 
+The [FusionReactor deadlock plugin](/Data-insights/Extras/Plugins/FusionReactor-Deadlock-Plugin/) polls all Java threads running in the JVM that your server is running on every 30 seconds. Any Java thread deadlocks detected are written to a log file (deadlock.log, see below) and a notification (see below) is created for that particular deadlock. 
 
 ## Notification
 
