@@ -145,6 +145,11 @@ nav:
      - Deep: Monitor-your-data/Deep/overview.md
      - MCP Interfaces: Monitor-your-data/MCP/mcp-overview.md
   - Features:
+     - User interface:
+        - Overview: UI/Overview.md
+        - Notifications: UI/Notifications.md
+        - Email alerting: UI/Alerting.md
+        - Users and roles: UI/Users.md
      - CPU Sampler:
         - Data-insights/Features/CPU-Sampler/CPU-Sampler.md
         - Settings: Data-insights/Features/CPU-Sampler/CPU-Sampler-Settings.md

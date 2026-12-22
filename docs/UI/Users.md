@@ -102,7 +102,7 @@ example, this means that a Manager on an instance that is monitoring
 another instance of FusionReactor will be granted Manager level access
 to the other instance of FusionReactor.
 
-See [Enterprise Dashboard](../Enterprise-Dashboard/Enterprise-Dashboard.md)
+See [Enterprise Dashboard](../Data-insights/Features/Enterprise-Dashboard/Enterprise-Dashboard.md)
 
 ## Configuration
 
