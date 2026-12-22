@@ -107,7 +107,7 @@ hide:
     </div>
   </div>
   <div class="frh-grid-3">
-    <a class="frh-card frh-soft" href="/Getting-started/Tutorials/know-the-ui/">
+    <a class="frh-card frh-soft" href="/Getting-started/Tutorials/intro-to-ui/">
       <span class="frh-tag">Application observability</span>
       <span class="frh-card-title">Get to know the UI</span>
       <span class="frh-card-text">A tour of the main views and where to find things.</span>
