@@ -86,6 +86,11 @@
   content: url("../images/FRAtom_Blue.svg");
 }
 
+/* Soften the atom mark (its electrons read as a face) so it's less prominent,
+   especially the white version on the navy drawer header */
+.md-nav__title .md-logo img,
+.md-nav__title .md-logo svg { opacity: .55; }
+
 /* Search box inside the white header */
 [data-md-color-scheme="default"] .md-search__form {
   background-color: var(--fr-tint);
