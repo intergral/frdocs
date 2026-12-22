@@ -59,26 +59,26 @@ nav:
      - Performance analysis:
         - Post-crash troubleshooting: Getting-started/Tutorials/crash-troubleshoot-onprem.md
         - Getting-started/Tutorials/resolve-slow-queries.md
-        - Getting-started/Troubleshooting/best-ways-to-monitor.md
-        - Getting-started/Troubleshooting/ignore-scheduled-tasks.md
-        - Getting-started/Troubleshooting/identify-slow-requests.md
-        - Getting-started/Tutorials/UEM.md
-        - Getting-started/Tutorials/memory-leaks.md
+        - What to monitor: Getting-started/Troubleshooting/best-ways-to-monitor.md
+        - Ignore specific requests: Getting-started/Troubleshooting/ignore-scheduled-tasks.md
+        - Find slow requests: Getting-started/Troubleshooting/identify-slow-requests.md
+        - User experience (UEM): Getting-started/Tutorials/UEM.md
+        - Memory leaks: Getting-started/Tutorials/memory-leaks.md
      - Infrastructure observability:
-        - Getting-started/Tutorials/scalability.md
-        - Getting-started/Tutorials/Common-issues/set-email-reports.md
-        - Getting-started/Tutorials/capacity-planning.md
+        - Scalability testing: Getting-started/Tutorials/scalability.md
+        - Email report alerts: Getting-started/Tutorials/Common-issues/set-email-reports.md
+        - Capacity planning: Getting-started/Tutorials/capacity-planning.md
      - Common support issues:
-        - Getting-started/Tutorials/Common-issues/managing-license-keys.md
-        - Getting-started/Tutorials/Common-issues/increase-SQL-query.md
-        - Getting-started/Tutorials/Common-issues/set-email-reports.md
-        - Getting-started/Tutorials/Common-issues/onprem-login.md
-        - Getting-started/Tutorials/Common-issues/CF2025-and-FR-2025-Startup-issue.md
-        - Getting-started/Tutorials/Common-issues/FR-wmic.exe-error.md
-        - Getting-started/Tutorials/Common-issues/TLS-deprecation-guide.md
+        - License keys: Getting-started/Tutorials/Common-issues/managing-license-keys.md
+        - SQL query limit: Getting-started/Tutorials/Common-issues/increase-SQL-query.md
+        - Email report alerts: Getting-started/Tutorials/Common-issues/set-email-reports.md
+        - Reset login: Getting-started/Tutorials/Common-issues/onprem-login.md
+        - CF 2025 startup issue: Getting-started/Tutorials/Common-issues/CF2025-and-FR-2025-Startup-issue.md
+        - wmic.exe error: Getting-started/Tutorials/Common-issues/FR-wmic.exe-error.md
+        - TLS deprecation: Getting-started/Tutorials/Common-issues/TLS-deprecation-guide.md
      - OpenTelemetry:
-        - OTel shipping with FusionReactor: Getting-started/Tutorials/otel-shipping.md
-        - Migrating from a dual OTel + FR agent setup: Getting-started/Tutorials/otel-migration.md
+        - OTel shipping: Getting-started/Tutorials/otel-shipping.md
+        - Migrating from dual OTel: Getting-started/Tutorials/otel-migration.md
   - Install:
      - Best Practices:
         - Overview: Best-Practices/Installation/installation-overview.md
