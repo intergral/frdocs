@@ -83,7 +83,7 @@ System Resources Settings**. There you will be able to find two tabs,
 As previously mentioned in the Enterprise Dashboard section, you have
 the ability to enable notifications based on the values that you want.
 More information about the System Resources Settings can be found here,
-[System Resource Settings](../System-Resources/Settings.md)
+[System Resource Settings](../Data-insights/Features/System-Resources/Settings.md)
 
 ### FusionReactor Deadlock Detector Plugin
 
@@ -93,7 +93,7 @@ deadlocks detected are written to a log file and a Notification is
 created for that particular deadlock. If the plugin detects a deadlock,
 a notification will be created and will contain any relevant information
 about the deadlock. More information can be found here,
-[FusionReactor Deadlock Plugin](../Plugins/FusionReactor-Deadlock-Plugin.md)</a>.
+[FusionReactor Deadlock Plugin](../Data-insights/Extras/Plugins/FusionReactor-Deadlock-Plugin.md)</a>.
 
 ## Email Alerting
 
@@ -146,7 +146,7 @@ listed below.
     3. WebRequest Memory Protection.
 
 Based on your needs and your environment, you have the ability to
-configure these options. More information can be found in [Protection Settings](../Crash-Protection/Settings.md).
+configure these options. More information can be found in [Protection Settings](../Data-insights/Features/Crash-protection/Settings.md).
 
 In order to enable to Crash Protection email alerting, you need to
 navigate to **Protection &gt; Settings &gt; Email Settings.** There you
@@ -172,4 +172,4 @@ corner of your screen and you should receive the test email. If the
 configuration is not successful, the a red error message is going to
 appear on the top right corner of your screen. In order to troubleshoot
 the issue, please make sure that the mail server setting are correct.
-More information about the Email Settings can be found [here](../Settings/Main-Menu.md).
+More information about the Email Settings can be found [here](../Data-insights/Features/Settings/Main-Menu.md).

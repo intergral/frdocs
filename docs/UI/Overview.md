@@ -1,4 +1,3 @@
-title: Overview
 # User Interface Overview
 
 When viewing the FusionReactor user interface, there are several
